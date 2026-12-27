@@ -5,13 +5,28 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [4.0.2]
+## [4.0.3] - 2026-12-27
+
+### Changed
+
+- Updated NuGet package dependencies in `Directory.Packages.props`:
+  - `MVFC.Pack.Analyzers` to `5.0.1`
+  - `mongodb.driver` to `3.14.2`
+  - `coverlet.collector` to `10.1.1`
+  - `xunit.runner.visualstudio` to `4.0.2`
+  - `xunit.v3` to `4.0.4`
+  - `Microsoft.NET.Test.Sdk` to `18.13.0`
+  - `Testcontainers.MongoDb` to `4.17.0`
+  - `MinVer` to `8.0.0` (from `8.1.0-alpha.1`)
+  - `Microsoft.Extensions.DependencyInjection` to `11.0.1` (.NET 11), `[10.0.16]` (.NET 10), and `[9.0.23]` (.NET 9)
+
+## [4.0.2] - 2026-11-13
 
 ### Changed
 
 - Updated MongoDB test container Docker image to `mongo:8.0.38`.
 
-## [4.0.1]
+## [4.0.1] - 2026-11-13
 
 ### Changed
 
@@ -43,25 +58,25 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Conditioned `MVFC.Pack.Analyzers` on `$(IsTestProject) != 'true'` in `Directory.Build.targets`.
 - Updated documentation and badges across READMEs for .NET 9, 10, and 11 support.
 
-## [3.3.6]
+## [3.3.6] - 2026-10-31
 
 ### Changed
 
 - Updated CI workflow runner to `ubuntu-22.04` in `.github/workflows/ci.yml`.
 
-## [3.3.5]
+## [3.3.5] - 2026-10-31
 
 ### Changed
 
 - Updated MongoDB test container Docker image to `mongodb/mongodb-community-server:8.0-ubuntu2204`.
 
-## [3.3.4]
+## [3.3.4] - 2026-10-31
 
 ### Changed
 
 - Updated test execution arguments in `build.cake` to remove redundant trx logger parameter.
 
-## [3.3.3]
+## [3.3.3] - 2026-10-31
 
 ### Added
 
@@ -71,7 +86,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Minor formatting adjustments in `Directory.Build.props`.
 
-## [3.3.2]
+## [3.3.2] - 2026-10-31
 
 ### Added
 
@@ -173,6 +188,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Entity mapping and collection name resolution.
 - Integration with Microsoft.Extensions.DependencyInjection.
 
+[4.0.3]: https://github.com/Marcus-V-Freitas/MVFC.MongoDbFlow/compare/v4.0.2...v4.0.3
 [4.0.2]: https://github.com/Marcus-V-Freitas/MVFC.MongoDbFlow/compare/v4.0.1...v4.0.2
 [4.0.1]: https://github.com/Marcus-V-Freitas/MVFC.MongoDbFlow/compare/v4.0.0...v4.0.1
 [4.0.0]: https://github.com/Marcus-V-Freitas/MVFC.MongoDbFlow/compare/v3.3.6...v4.0.0
